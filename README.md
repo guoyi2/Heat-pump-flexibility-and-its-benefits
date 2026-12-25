@@ -260,14 +260,19 @@ Output data and results/
 │   ├── Figure 2.ipynb
 │   ├── Figure 3.ipynb
 │   ├── Figure 4.ipynb
-│   ├── Extended Data Figure 2 - Supplementary Figure 6-8.ipynb
-│   ├── Extended Data Figure 3-4.ipynb
-│   ├── Extended Data Figure 5.ipynb
-│   ├── Supplementary Figure 1.ipynb
+│   ├── Supplementary Figure 1_12-14.ipynb
 │   ├── Supplementary Figure 2.ipynb
-│   ├── Supplementary Figure 3.ipynb
-│   ├── Supplementary Figure 4.ipynb
+│   ├── Supplementary Figure 3-4.ipynb
 │   ├── Supplementary Figure 5.ipynb
+│   ├── Supplementary Figure 6.ipynb
+│   ├── Supplementary Figure 7.ipynb
+│   ├── Supplementary Figure 8.ipynb
+│   ├── Supplementary Figure 9.ipynb
+│   ├── Supplementary Figure 10.ipynb
+│   ├── Supplementary Figure 11.ipynb
+│   ├── Supplementary Figure 15.ipynb
+│   ├── Supplementary Figure 16-17.ipynb
+│   ├── Supplementary_Building_Data_2021.xlsx
 │   ├── Aggregated_flexibility_PROJECTION_per_canton_2021_2050.xlsx
 │   └── requirement.txt
 │
@@ -300,9 +305,13 @@ Output data and results/
 
 ### Power system simulation
 
+<<<<<<< Updated upstream
 The code and data used specifically for the power system simulations are available upon reasonable request. All other code, data, and materials relevant to this work are ready for public release, and a subset of the data is included here for review. Further details on the power system optimization framework and the associated software can be found at [Nexus-e](https://nexus-e.org/). All simulations were conducted on [ETH Euler](https://docs.hpc.ethz.ch/hardware/), with each full scenario run typically requiring approximately 5 days of computation.
 
 
+=======
+Code and data for power systems simulations are available upon request.The details of power system optimization and its assocaited software can be found at (https://nexus-e.org/). Our simulations were running on the ETH Euler (https://docs.hpc.ethz.ch/hardware/). One full scenario run typically requires approximately 5 days of computing time.*
+>>>>>>> Stashed changes
 
 ### Figure-to-notebook mapping
 The notebooks are named according to the figure(s) they reproduce:
@@ -313,14 +322,19 @@ The notebooks are named according to the figure(s) they reproduce:
 | `Figure 2.ipynb` | Figure 2 in main manuscript |
 | `Figure 3.ipynb` | Figure 3 in main manuscript |
 | `Figure 4.ipynb` | Figure 4 in main manuscript |
-| `Extended Data Figure 2 - Supplementary Figure 6-8.ipynb` | Extended Data Figure 2 in main manuscript and Supplementary Figures 6–8 in supplementary information |
-| `Extended Data Figure 3-4.ipynb` | Extended Data Figures 3–4 in main manuscript |
-| `Extended Data Figure 5.ipynb` | Extended Data Figure 5 in main manuscript |
-| `Supplementary Figure 1.ipynb` | Supplementary Figure 1 in supplementary information |
+| `Supplementary Figure 1_12-14.ipynb` | Supplementary Figure 1,12,13 and 14 in supplementary information |
 | `Supplementary Figure 2.ipynb` | Supplementary Figure 2 in supplementary information |
-| `Supplementary Figure 3.ipynb` | Supplementary Figure 3 in supplementary information |
-| `Supplementary Figure 4.ipynb` | Supplementary Figure 4 in supplementary information |
+| `Supplementary Figure 3-4.ipynb` | Supplementary Figure 3 and 4 in supplementary information |
 | `Supplementary Figure 5.ipynb` | Supplementary Figure 5 in supplementary information |
+| `Supplementary Figure 6.ipynb` | Supplementary Figure 6 in supplementary information |
+| `Supplementary Figure 7.ipynb` | Supplementary Figure 7 in supplementary information |
+| `Supplementary Figure 8.ipynb` | Supplementary Figure 8 in supplementary information |
+| `Supplementary Figure 9.ipynb` | Supplementary Figure 9 in supplementary information |
+| `Supplementary Figure 10.ipynb` | Supplementary Figure 10 in supplementary information |
+| `Supplementary Figure 11.ipynb` | Supplementary Figure 11 in supplementary information |
+| `Supplementary Figure 15.ipynb` | Supplementary Figure 15 in supplementary information |
+| `Supplementary Figure 16-17.ipynb` | Supplementary Figure 16 and 17 in supplementary information |
+
 
 ### How to run
 1. Create and activate the Python environment with the required dependencies.
