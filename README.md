@@ -374,7 +374,7 @@ The notebooks are named according to the figure(s) they reproduce:
 
 ## Contact information
 
-**Corresponding author:** Yi Guo  
+**Contact author:** Yi Guo  
 **Organization:** Beijing Institute of Technology  
 **Email:** yi.guo@bit.edu.cn; yi.guo@ieee.org  
 
