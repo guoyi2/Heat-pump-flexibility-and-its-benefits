@@ -76,9 +76,9 @@ cantons = {'AG', 'BE', 'ZH'};
 | AR | Appenzell Ausserrhoden | BE | Bern |
 | BL | Basel-Landschaft | BS | Basel-Stadt |
 | FR | Fribourg | GE | Geneva |
-| GL | Glarus | GR | Graubunden |
+| GL | Glarus | GR | Graubünden |
 | JU | Jura | LU | Lucerne |
-| NE | Neuchatel | NW | Nidwalden |
+| NE | Neuchâtel | NW | Nidwalden |
 | OW | Obwalden | SG | St. Gallen |
 | SH | Schaffhausen | SO | Solothurn |
 | SZ | Schwyz | TG | Thurgau |
@@ -203,7 +203,7 @@ A: Add the corresponding CSV file to `data/buildings/buildings_info_ch/projectio
 
 
 ## Module 2: Output data and results
-This folder contains the Jupyter notebooks used to analyze the outputs and generate the figures included in the manuscript, the Extended Data, and the Supplementary Information, which contains the following results:
+This folder contains the Jupyter notebooks used to analyse the outputs and generate the figures included in the manuscript, the Extended Data, and the Supplementary Information, which contains the following results:
 
 ### Main figures
 - `Figure 1.ipynb`
@@ -211,20 +211,23 @@ This folder contains the Jupyter notebooks used to analyze the outputs and gener
 - `Figure 3.ipynb`
 - `Figure 4.ipynb`
 
-### Extended Data figures
-- `Extended Data Figure 2 - Supplementary Figure 6-8.ipynb`
-- `Extended Data Figure 3-4.ipynb`
-- `Extended Data Figure 5.ipynb`
 
 ### Supplementary figures
-- `Supplementary Figure 1.ipynb`
+- `Supplementary Figure 1_12-14.ipynb`
 - `Supplementary Figure 2.ipynb`
-- `Supplementary Figure 3.ipynb`
-- `Supplementary Figure 4.ipynb`
+- `Supplementary Figure 3-4.ipynb`
 - `Supplementary Figure 5.ipynb`
+- `Supplementary Figure 6.ipynb`
+- `Supplementary Figure 7.ipynb`
+- `Supplementary Figure 8.ipynb`
+- `Supplementary Figure 9.ipynb`
+- `Supplementary Figure 10.ipynb`
+- `Supplementary Figure 11.ipynb`
+- `Supplementary Figure 15.ipynb`
+- `Supplementary Figure 16-17.ipynb`
 
 ### Software environment
-The notebooks were created with a Python 3 Jupyter kernel. The notebook metadata indicates Python **3.13.5** in the saved environment. To reproduce the figures, the following Python packages are required:
+The notebooks were saved with a Python 3 Jupyter kernel. The notebook metadata indicates Python **3.13.5** in the saved environment. To reproduce the figures, the following Python packages are required:
 
 - `jupyter`
 - `numpy`
@@ -243,7 +246,7 @@ Additional packages required by some notebooks:
 - `pyproj`
 - `mpl_toolkits`
 
-which are also included in `requirement.txt`.
+which also are included in `requirement.txt`.
 
 ### Data requirements
 All data required to run the analyses and visualization can be found in the folder `Output_data`. 
@@ -299,19 +302,13 @@ Output data and results/
 │   ├── SHP-SWEET EDGE/
 │   └── municipalities_result/
 │   └── flexibility_temperature_ch_2024_Tset22.0_10000_RCP26_Quant50_Category II.mat
-└── README.md
+└── README.MD
 
 ```
 
 ### Power system simulation
 
-<<<<<<< Updated upstream
-The code and data used specifically for the power system simulations are available upon reasonable request. All other code, data, and materials relevant to this work are ready for public release, and a subset of the data is included here for review. Further details on the power system optimization framework and the associated software can be found at [Nexus-e](https://nexus-e.org/). All simulations were conducted on [ETH Euler](https://docs.hpc.ethz.ch/hardware/), with each full scenario run typically requiring approximately 5 days of computation.
-
-
-=======
-Code and data for power systems simulations are available upon request.The details of power system optimization and its assocaited software can be found at (https://nexus-e.org/). Our simulations were running on the ETH Euler (https://docs.hpc.ethz.ch/hardware/). One full scenario run typically requires approximately 5 days of computing time.*
->>>>>>> Stashed changes
+Code and data for power systems simulations are available upon request. The details of power system optimization and its associated software can be found at (https://nexus-e.org/). Our simulations were running on the ETH Euler (https://docs.hpc.ethz.ch/hardware/). One full scenario run typically requires approximately 5 days of computing time.*
 
 ### Figure-to-notebook mapping
 The notebooks are named according to the figure(s) they reproduce:
@@ -322,7 +319,7 @@ The notebooks are named according to the figure(s) they reproduce:
 | `Figure 2.ipynb` | Figure 2 in main manuscript |
 | `Figure 3.ipynb` | Figure 3 in main manuscript |
 | `Figure 4.ipynb` | Figure 4 in main manuscript |
-| `Supplementary Figure 1_12-14.ipynb` | Supplementary Figure 1,12,13 and 14 in supplementary information |
+| `Supplementary Figure 1_12-14.ipynb` | Supplementary Figure 1, 12, 13 and 14 in supplementary information |
 | `Supplementary Figure 2.ipynb` | Supplementary Figure 2 in supplementary information |
 | `Supplementary Figure 3-4.ipynb` | Supplementary Figure 3 and 4 in supplementary information |
 | `Supplementary Figure 5.ipynb` | Supplementary Figure 5 in supplementary information |
