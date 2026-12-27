@@ -203,7 +203,7 @@ A: Add the corresponding CSV file to `data/buildings/buildings_info_ch/projectio
 
 
 ## Module 2: Output data and results
-This folder contains the Jupyter notebooks used to analyse the outputs and generate the figures included in the manuscript, the Extended Data, and the Supplementary Information, which contains the following results:
+This folder contains the Jupyter notebooks used to analyse the outputs and generate the figures included in the manuscript and the Supplementary Information, which contains the following results:
 
 ### Main figures
 - `Figure 1.ipynb`
@@ -246,7 +246,7 @@ Additional packages required by some notebooks:
 - `pyproj`
 - `mpl_toolkits`
 
-which also are included in `requirement.txt`.
+which also are included in `requirements.txt`.
 
 ### Data requirements
 All data required to run the analyses and visualization can be found in the folder `Output_data`. 
